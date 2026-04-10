@@ -1,0 +1,9 @@
+[package]
+name = "mapdown"
+version = "0.1.0"
+edition = "2021"
+description = "Convert Markdown map representations to hex grids"
+
+license-file = "LICENSE"
+
+[dependencies]
